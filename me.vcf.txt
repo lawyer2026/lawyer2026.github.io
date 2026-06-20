@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0 # 推荐 3.0 版本，国内主流系统兼容性最佳
+FN:马军海
+N:马;军海;;;
+ORG:湖北江衡律师事务所
+TITLE:Lawyer
+TEL;TYPE=CELL:+8613387576662 # 建议带上国际区号
+EMAIL:HBJHlawyer@163.com
+URL:https://github.com/lawyer2026
+NOTE:专注企业，筑法为盾，护航致远。欢迎添加交流微信：taihaowh
+END:VCARD
